@@ -1,0 +1,9 @@
+.godot/
+node_modules/
+dist/
+build/
+output/
+*.log
+*.exe
+*.pck
+.env*
